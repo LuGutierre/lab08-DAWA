@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title><%= title %></title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+<!-- NAVBAR CON IMAGEN -->
+<nav class="navbar glass-navbar">
+    <h2>🍽 Sabores a Tiempo</h2>
+    <div>
+        <a href="/">Inicio</a>
+        <a href="/about">Nosotros</a>
+        <a href="/services">Servicios</a>
+        <a href="/contact">Contacto</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <h1>Contáctanos</h1>
+</header>
+
+<section class="contacto-container">
+
+    <!-- GRID PRINCIPAL -->
+        <div class="contact-grid">
+        <!-- FORMULARIO -->
+        <div class="form-card glass">
+            <h2>Envíanos un mensaje</h2>
+
+            <form action="/contact" method="POST">
+
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+                <input type="email" name="email" placeholder="Tu correo" required>
+
+                <textarea name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+
+                <button type="submit" class="btn-primary">
+                    📩 Enviar mensaje
+                </button>
+
+            </form>
+        </div>
+
+        <div class="contact-grid">
+
+        <!-- INFO -->
+        <div class="card-contacto glass">
+            <h3>📞 Teléfonos</h3>
+            <p>+51 987 654 321</p>
+            <p>+51 912 345 678</p>
+
+            <h3>📧 Correos</h3>
+            <p>info@saboresatiempo.com</p>
+            <p>ventas@saboresatiempo.com</p>
+        </div>
+    
+    </div>
+
+    </div>
+
+    <!-- UBICACIONES -->
+    <h2 class="subtitulo">Ubicaciones</h2>
+
+    <div class="ubicaciones-horizontal">
+        <button onclick="cambiarMapa('/images/yanahuaramaps.jpeg')">Yanahuara</button>
+        <button onclick="cambiarMapa('/images/caymamaps.jpeg')">Cayma</button>
+        <button onclick="cambiarMapa('/images/cerrocoloradomaps.jpeg')">Cerro Colorado</button>
+    </div>
+
+    <div class="mapa">
+        <img id="mapa-img" src="/images/yanahuaramaps.jpeg">
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>Facebook • Instagram • TikTok</p>
+</footer>
+
+<script>
+function cambiarMapa(ruta){
+    document.getElementById("mapa-img").src = ruta;
+}
+</script>
+
+</body>
+</html>
